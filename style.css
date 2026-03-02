@@ -1,0 +1,94 @@
+/* Importando uma fonte mais moderna */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    /* Degradê vibrante no fundo */
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 420px;
+    text-align: center;
+}
+
+h1 {
+    color: #4a148c;
+    margin-bottom: 1.5rem;
+    font-size: 1.8rem;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+input {
+    flex: 1;
+    padding: 12px 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 12px;
+    outline: none;
+    transition: border-color 0.3s;
+    font-size: 1rem;
+}
+
+input:focus {
+    border-color: #764ba2;
+}
+
+button {
+    padding: 12px 20px;
+    background: #ff4081; /* Rosa vibrante */
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.3s;
+}
+
+button:hover {
+    background: #f50057;
+    transform: scale(1.05);
+}
+
+.resultado {
+    background: #f9f9ff;
+    padding: 15px;
+    border-radius: 15px;
+    text-align: left;
+}
+
+.resultado p {
+    margin: 12px 0;
+    color: #555;
+    font-size: 0.95rem;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px dashed #ddd;
+    padding-bottom: 5px;
+}
+
+/* Cor de destaque para os dados retornados */
+.resultado span {
+    color: #764ba2;
+    font-weight: 600;
+}
+
+/* Efeito para quando não houver dado ainda */
+span:empty::before {
+    content: "---";
+    color: #ccc;
+}
